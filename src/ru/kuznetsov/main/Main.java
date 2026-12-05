@@ -126,9 +126,9 @@ public class Main {
         System.out.println("Города имеют одинаковые наборы дорог: " + first.equals(second));
 
         System.out.println("\nЗадание 5.9. Городим");
-        City cityA = new City("A");
+        City cityA = new TwoWayCity("A");
         City cityB = new City("B");
-        City cityC = new TwoWayCity("C");
+        City cityC = new City("C");
         City cityD = new TwoWayCity("D");
         City cityE = new City("E");
 
@@ -139,11 +139,10 @@ public class Main {
         cityD.addRoad(cityE);
         cityE.addRoad(cityC);
 
-        System.out.println("B -> A: " + cityB.hasRoadTo(cityA));
         System.out.println("A -> B: " + cityA.hasRoadTo(cityB));
-        System.out.println("C -> A: " + cityC.hasRoadTo(cityA));
+        System.out.println("B -> A: " + cityB.hasRoadTo(cityA));
         System.out.println("B -> C: " + cityB.hasRoadTo(cityC));
-        System.out.println("C -> B: " + cityC.hasRoadTo(cityB));
+        System.out.println("C -> A: " + cityC.hasRoadTo(cityA));
         System.out.println("B -> D: " + cityB.hasRoadTo(cityD));
         System.out.println("D -> B: " + cityD.hasRoadTo(cityB));
         System.out.println("D -> E: " + cityD.hasRoadTo(cityE));
